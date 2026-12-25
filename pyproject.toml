@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ontologyflow"
+version = "1.0.0"
+description = "OntologyFlow Studio - BFO 2020, clean-architecture ontology, PyEcore, Tkinter flowcharts, pydantic-graph and Pydantic AI."
+requires-python = ">=3.11"
+dependencies = [
+    "pyecore==0.15.2",
+    "pydantic==2.12.5",
+    "pydantic-graph==2.83.0",
+    "pydantic-ai==2.83.0",
+    "openai>=1.0",
+    "anthropic>=0.40",
+    "google-genai>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.2"]
+
+[project.scripts]
+ontologyflow = "ontologyflow.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["ontologyflow*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

@@ -1,0 +1,7 @@
+pyecore==0.15.2
+pydantic==2.12.5
+pydantic-graph==2.83.0
+pydantic-ai==2.83.0
+openai==3.74.1
+anthropic==2.24.0
+google-genai==3.12.0
